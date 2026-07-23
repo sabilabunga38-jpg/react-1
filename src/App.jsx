@@ -4,7 +4,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Sidebar from "./components/Sidebar";
 import ProductCard from "./components/ProductCard";
-
+import Counter from "./components/Counter";
 import sabilaaa from "./assets/sabilaaa.jpeg";
 
 import cheesecake from "./assets/products/cheesecake.png";
@@ -84,7 +84,7 @@ function App() {
 
             </div>
           </div>
-
+            <Counter />
         </main>
       </div>
 
